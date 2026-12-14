@@ -1,5 +1,6 @@
 /*
  * mpi_bench.c - MPI Microbenchmarks
+ * Ethan Ambrossi and Joud Bitar
  *
  * Measures four MPI communication primitives:
  *   - point-to-point latency (ping-pong)
