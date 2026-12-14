@@ -1,5 +1,7 @@
 # MPI Microbenchmarks
 
+By Ethan Ambrossi and Joud Bitar. CPSC 375: High-Performance Computing, Trinity College, 2026.
+
 A small, self-contained benchmark suite for measuring how an MPI installation
 performs on the four communication primitives that almost every distributed
 program depends on:
